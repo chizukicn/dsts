@@ -1,0 +1,41 @@
+{
+  "name": "@dsts/observability",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "MLflow, Langfuse, and OTLP tracing for dsts",
+  "author": "chizukicn",
+  "license": "MIT",
+  "homepage": "https://github.com/chizukicn/dsts/tree/main/packages/observability#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chizukicn/dsts.git",
+    "directory": "packages/observability"
+  },
+  "bugs": {
+    "url": "https://github.com/chizukicn/dsts/issues"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "tsdown --config-loader tsx",
+    "test": "vitest run --config ../../vitest.config.ts packages/observability/tests",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@dsts/core": "workspace:^",
+    "@opentelemetry/api": "catalog:otel",
+    "@opentelemetry/exporter-trace-otlp-proto": "catalog:otel",
+    "@opentelemetry/resources": "catalog:otel",
+    "@opentelemetry/sdk-trace": "catalog:otel"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "dsts"
+  ],
+  "ignorePaths": [
+    "node_modules",
+    "dist",
+    ".next",
+    "pnpm-lock.yaml",
+    "mlartifacts",
+    "mlflow.db",
+    ".codegraph",
+    ".tmp"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "dsts-monorepo",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@12.23.0",
+  "description": "Monorepo for dsts — a type-complete, engineering-first DSPy for TypeScript",
+  "author": "chizukicn",
+  "license": "MIT",
+  "homepage": "https://github.com/chizukicn/dsts#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chizukicn/dsts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chizukicn/dsts/issues"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "pnpm -r run build",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p playground/tsconfig.json --incremental false",
+    "test": "vitest",
+    "lint": "eslint .",
+    "playground": "pnpm --filter @dsts/playground dev"
+  },
+  "devDependencies": {
+    "@clack/core": "catalog:tooling",
+    "@clack/prompts": "catalog:tooling",
+    "@curev/eslint-config": "catalog:tooling",
+    "@dsts/core": "workspace:*",
+    "@dsts/observability": "workspace:*",
+    "@types/node": "catalog:",
+    "eslint": "catalog:tooling",
+    "jiti": "catalog:tooling",
+    "lint-staged": "catalog:tooling",
+    "simple-git-hooks": "catalog:tooling",
+    "tsdown": "catalog:tooling",
+    "tsx": "catalog:tooling",
+    "typescript": "catalog:",
+    "vitest": "catalog:tooling",
+    "zod": "catalog:"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm exec lint-staged && pnpm typecheck"
+  },
+  "lint-staged": {
+    "*.{js,jsx,cjs,mjs,ts,tsx,cts,mts}": "eslint --no-warn-ignored"
+  }
+}

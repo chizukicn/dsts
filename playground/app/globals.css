@@ -1,0 +1,19 @@
+@unocss all;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, color-mix(in oklab, var(--primary) 12%, transparent), transparent 36%),
+    radial-gradient(circle at bottom right, color-mix(in oklab, var(--muted-foreground) 8%, transparent), transparent 30%),
+    var(--background);
+  color: var(--foreground);
+}

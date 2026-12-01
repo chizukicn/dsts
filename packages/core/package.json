@@ -1,0 +1,34 @@
+{
+  "name": "@dsts/core",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Signatures, modules, adapters, and OpenAI-compatible LM for dsts",
+  "author": "chizukicn",
+  "license": "MIT",
+  "homepage": "https://github.com/chizukicn/dsts/tree/main/packages/core#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chizukicn/dsts.git",
+    "directory": "packages/core"
+  },
+  "bugs": {
+    "url": "https://github.com/chizukicn/dsts/issues"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "tsdown --config-loader tsx",
+    "test": "vitest run --config ../../vitest.config.ts packages/core/tests",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "compilerOptions": {
+    "incremental": true,
+    "target": "ES2022",
+    "jsx": "react-jsx",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "paths": {
+      "@/*": [
+        "./*"
+      ],
+      "@dsts/core": [
+        "../packages/core/src/index.ts"
+      ],
+      "@dsts/openai": [
+        "../packages/openai/src/index.ts"
+      ],
+      "@dsts/anthropic": [
+        "../packages/anthropic/src/index.ts"
+      ],
+      "@dsts/ai-sdk": [
+        "../packages/ai-sdk/src/index.ts"
+      ],
+      "@dsts/observability": [
+        "../packages/observability/src/index.ts"
+      ]
+    },
+    "resolveJsonModule": true,
+    "allowJs": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

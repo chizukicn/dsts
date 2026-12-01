@@ -1,0 +1,36 @@
+{
+  "name": "@dsts/openai",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "OpenAI Responses API bridge for dsts",
+  "author": "chizukicn",
+  "license": "MIT",
+  "homepage": "https://github.com/chizukicn/dsts/tree/main/packages/openai#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chizukicn/dsts.git",
+    "directory": "packages/openai"
+  },
+  "bugs": {
+    "url": "https://github.com/chizukicn/dsts/issues"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "tsdown --config-loader tsx"
+  },
+  "dependencies": {
+    "@dsts/core": "workspace:^",
+    "openai": "catalog:llm"
+  }
+}

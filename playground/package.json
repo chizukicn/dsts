@@ -1,0 +1,73 @@
+{
+  "name": "@dsts/playground",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Next.js playground for dsts",
+  "author": "chizukicn",
+  "license": "MIT",
+  "homepage": "https://github.com/chizukicn/dsts/tree/main/playground#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chizukicn/dsts.git",
+    "directory": "playground"
+  },
+  "bugs": {
+    "url": "https://github.com/chizukicn/dsts/issues"
+  },
+  "scripts": {
+    "dev": "next dev --port 5173",
+    "build": "next build",
+    "start": "next start --port 5173"
+  },
+  "dependencies": {
+    "@ai-sdk/react": "catalog:llm",
+    "@dsts/anthropic": "workspace:*",
+    "@dsts/core": "workspace:*",
+    "@dsts/observability": "workspace:*",
+    "@dsts/openai": "workspace:*",
+    "@radix-ui/react-collapsible": "catalog:ui",
+    "@radix-ui/react-dialog": "catalog:ui",
+    "@radix-ui/react-dropdown-menu": "catalog:ui",
+    "@radix-ui/react-hover-card": "catalog:ui",
+    "@radix-ui/react-scroll-area": "catalog:ui",
+    "@radix-ui/react-select": "catalog:ui",
+    "@radix-ui/react-separator": "catalog:ui",
+    "@radix-ui/react-slot": "catalog:ui",
+    "@radix-ui/react-tooltip": "catalog:ui",
+    "@radix-ui/react-use-controllable-state": "catalog:ui",
+    "@streamdown/cjk": "catalog:ui",
+    "@streamdown/code": "catalog:ui",
+    "@streamdown/math": "catalog:ui",
+    "@streamdown/mermaid": "catalog:ui",
+    "ai": "catalog:llm",
+    "class-variance-authority": "catalog:ui",
+    "clsx": "catalog:ui",
+    "cmdk": "catalog:ui",
+    "lucide-react": "catalog:ui",
+    "motion": "catalog:ui",
+    "nanoid": "catalog:ui",
+    "next": "catalog:react",
+    "next-intl": "catalog:react",
+    "react": "catalog:react",
+    "react-dom": "catalog:react",
+    "shiki": "catalog:ui",
+    "streamdown": "catalog:ui",
+    "tailwind-merge": "catalog:ui",
+    "use-stick-to-bottom": "catalog:ui",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "@types/react": "catalog:react",
+    "@types/react-dom": "catalog:react",
+    "@unocss/postcss": "catalog:ui",
+    "@unocss/preset-wind4": "catalog:ui",
+    "@unocss/reset": "catalog:ui",
+    "postcss": "catalog:ui",
+    "typescript": "catalog:",
+    "unocss": "catalog:ui",
+    "unocss-preset-animations": "catalog:ui",
+    "unocss-preset-shadcn": "catalog:ui"
+  }
+}
